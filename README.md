@@ -2,9 +2,9 @@
 
 # 🎮 Maze Escape Game
 
-### A 2D Desktop Adventure Game built with C# & Windows Forms
+### A 2D Desktop Maze Game built with C# & Windows Forms
 
-*An Object-Oriented Programming (OOP) project demonstrating game development fundamentals, event-driven programming, and interactive desktop application design.*
+*An Object-Oriented Programming (OOP) project demonstrating event-driven programming, collision detection, and interactive desktop game development.*
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -17,25 +17,31 @@
 
 # 📖 Overview
 
-**Maze Escape Game** is a desktop game developed in **C# using Windows Forms** as part of an Object-Oriented Programming project.
+**Maze Escape Game** is a desktop game developed in **C# using Windows Forms** as an Object-Oriented Programming project.
 
-Players must navigate through a maze, avoid obstacles, and successfully reach the exit. The project focuses on implementing OOP concepts while providing an engaging and interactive gaming experience.
+The objective is to guide the player safely through a maze while avoiding obstacles and reaching the exit. The project demonstrates the practical implementation of object-oriented programming concepts along with event-driven programming and GUI development.
+
+---
+
+## 🎥 Gameplay Demo
+
+▶️ **Gameplay Video:** [Gameplay.mp4](Gameplay.mp4)
 
 ---
 
 # ✨ Features
 
 - 🎮 Interactive maze gameplay
-- 🧩 Challenging maze navigation
+- 🧩 Fixed maze with obstacle navigation
 - 💥 Collision detection
-- 🏆 Win & Lose conditions
-- ⌨️ Keyboard controls
-- 🎨 User-friendly graphical interface
-- ⚡ Real-time gameplay mechanics
+- 🏆 Win and Game Over screens
+- ⌨️ Keyboard-controlled player movement
+- 🎨 User-friendly Windows Forms interface
+- ⚡ Smooth event-driven gameplay
 
 ---
 
-# 🛠️ Technologies Used
+# 🛠 Technologies Used
 
 | Technology | Purpose |
 |------------|----------|
@@ -46,60 +52,40 @@ Players must navigate through a maze, avoid obstacles, and successfully reach th
 
 ---
 
-# 📚 Object-Oriented Programming Concepts
+# 📚 OOP Concepts Demonstrated
 
-This project demonstrates the practical implementation of:
+This project applies several Object-Oriented Programming concepts, including:
 
-- ✔ Classes & Objects
-- ✔ Encapsulation
-- ✔ Inheritance
-- ✔ Polymorphism
-- ✔ Abstraction
-- ✔ Event-Driven Programming
+- Classes & Objects
+- Encapsulation
+- Event-Driven Programming
+- Modular Code Organization
 
 ---
 
-## 🎥 Gameplay Demo
+# 🎯 Objective
 
-Watch the gameplay video here:
-
-[▶️ Gameplay Demo](Gameplay.mp4)
-
----
-
-# 🎯 Game Objective
-
-Your mission is simple:
-
-- Navigate through the maze
-- Avoid obstacles
-- Reach the destination
-- Win the game before losing
+Navigate through the maze, avoid obstacles, and successfully reach the destination to complete the game.
 
 ---
 
 # 📂 Project Structure
 
-```
+```text
 MazeEscape-Game
 │
-├── Assets
+├── Assets/
+├── Images/
+├── Properties/
 ├── Gameplay.mp4
-├── Images
-│
-├── Properties
-│
-├── Forms
-│
 ├── Program.cs
 ├── MazeEscape.sln
-├── README.md
-└── LICENSE
+└── README.md
 ```
 
 ---
 
-# 🚀 Installation
+# 🚀 Getting Started
 
 ### Clone the repository
 
@@ -109,45 +95,29 @@ git clone https://github.com/Meerab786/MazeEscape.git
 
 ### Open the project
 
-Open
+Open the solution file:
 
-```
+```text
 MazeEscape.sln
 ```
 
-using Visual Studio.
+using **Visual Studio**.
 
 ### Run
 
-Press
-
-```
-F5
-```
-
-or click **Start**.
+Press **F5** or click **Start** to build and launch the game.
 
 ---
 
 # 💡 Future Improvements
 
-- Multiple difficulty levels
+- Multiple maze levels
 - Random maze generation
-- Sound effects
-- Background music
-- Save & Load progress
+- Sound effects and background music
+- Timer mode
 - Scoreboard
-- Leaderboard
-- More levels
-- Animations
-
----
-
-# 🤝 Contributing
-
-Contributions, suggestions, and feedback are always welcome.
-
-Feel free to fork the repository and submit a pull request.
+- Improved animations
+- Enhanced UI/UX
 
 ---
 
@@ -155,8 +125,12 @@ Feel free to fork the repository and submit a pull request.
 
 ## 👩‍💻 Developed By
 
-### **Meerab Usman**
+### Meerab Usman
 
-Computer Science Student
+**Computer Science Student**
+
+⭐ If you enjoyed exploring this project, consider giving it a star!
+
+</div>
 
 </div>
