@@ -98,7 +98,7 @@ git clone https://github.com/Meerab786/MazeEscape.git
 Open the solution file:
 
 ```text
-MazeEscape.sln
+MazeEscape.slnx
 ```
 
 using **Visual Studio**.
