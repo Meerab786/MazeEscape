@@ -59,16 +59,11 @@ This project demonstrates the practical implementation of:
 
 ---
 
-# 🎥 Gameplay Demo
+## 🎥 Gameplay Demo
 
-📹 **Watch the gameplay video here**
+Watch the gameplay video here:
 
-> *(Upload `Gameplay.mp4` inside a `Demo` folder and link it here.)*
-
-```
-Demo/
-    Gameplay.mp4
-```
+[▶️ Gameplay Demo](Gameplay.mp4)
 
 ---
 
@@ -89,9 +84,7 @@ Your mission is simple:
 MazeEscape-Game
 │
 ├── Assets
-├── Demo
-│     Gameplay.mp4
-│
+├── Gameplay.mp4
 ├── Images
 │
 ├── Properties
@@ -158,17 +151,11 @@ Feel free to fork the repository and submit a pull request.
 
 ---
 
-# 📄 License
-
-This project is developed for educational and learning purposes.
-
----
-
 <div align="center">
 
 ## 👩‍💻 Developed By
 
-### **Meerab**
+### **Meerab Usman**
 
 Computer Science Student
 
