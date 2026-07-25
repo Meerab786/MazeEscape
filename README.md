@@ -129,8 +129,6 @@ Press **F5** or click **Start** to build and launch the game.
 
 **Computer Science Student**
 
-⭐ If you enjoyed exploring this project, consider giving it a star!
-
 </div>
 
 </div>
