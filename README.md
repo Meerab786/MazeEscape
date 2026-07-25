@@ -111,7 +111,7 @@ MazeEscape-Game
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YourUsername/MazeEscape-Game.git
+git clone https://github.com/Meerab786/MazeEscape.git
 ```
 
 ### Open the project
@@ -171,7 +171,5 @@ This project is developed for educational and learning purposes.
 ### **Meerab**
 
 Computer Science Student
-
-⭐ If you enjoyed this project, consider giving it a **Star**.
 
 </div>
